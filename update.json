@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v1.0.1/DC-Spire-1.0.1.apk",
-  "sha256": "4fa9e436c64c8823827c456c456c29bbdd8a3055d9992a6fba6c0dee489cb45a",
-  "notes": "DC Spire 1.0.1: reliable attack animations (queued lunges, hit flash, recoil, death burst), Slay the Spire fanned hand with pop-up select, drag-up-to-play and card fly-out, clear selected/played feedback, 21 sound effects, looping background music with Music/SFX toggles and top-bar mute."
+  "versionCode": 3,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.0/DC-Spire-2.0.0.apk",
+  "sha256": "ce26ebc0599e3d3a24eff0e9cfd4318e9b4e1532b0d1769b6c55aa1b97846ae3",
+  "notes": "DC Spire 2.0.0 Major Overhaul: 3 original mod-inspired hero mechanics — Vanguard Commander (3-Unit Tag-In Squad), Deadeye Ranger (Bullseye Center-of-Hand + Mark), and Runesmith Monk (3-Slot Forge & Fuse Anvil creating 0-cost Masterwork cards), 52 brand-new original cards, 12 original Tiny Swords relics, and 7 new foley sound effects."
 }
