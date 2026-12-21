@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.0/DC-Spire-2.0.0.apk",
-  "sha256": "ce26ebc0599e3d3a24eff0e9cfd4318e9b4e1532b0d1769b6c55aa1b97846ae3",
-  "notes": "DC Spire 2.0.0 Major Overhaul: 3 original mod-inspired hero mechanics — Vanguard Commander (3-Unit Tag-In Squad), Deadeye Ranger (Bullseye Center-of-Hand + Mark), and Runesmith Monk (3-Slot Forge & Fuse Anvil creating 0-cost Masterwork cards), 52 brand-new original cards, 12 original Tiny Swords relics, and 7 new foley sound effects."
+  "versionCode": 5,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.2/DC-Spire-2.0.2.apk",
+  "sha256": "770d5e90bd5dda5292870e36b14ce6bfe56506dbfc8d86eb669d22e8fb8918a2",
+  "notes": "DC Spire 2.0.2: all bottom pop-up messages replaced by in-app top info cards below the top bar (Relics, Food with Eat/Discard/Close, notices); top bar now sits below the phone status bar; simpler 3-column, 9-floor map; plain-English top tooltips for hero mechanics and card keywords."
 }
