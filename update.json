@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.3/DC-Spire-2.0.3.apk",
-  "sha256": "70af93661e5c09667b996198057b76adfcb17bf64f5930f1fc24521a17940a52",
-  "notes": "DC Spire 2.0.3: each Vanguard Squad Lead now has its own colored warrior sprite and pulsing aura, with a tag-in burst and callout when the Lead changes; bigger color-coded status pills (Vulnerable, Weak, Poison, Mark, Fury) with on-character effects, tappable for explanations; big shield with the Block number on heroes and enemies."
+  "versionCode": 7,
+  "versionName": "2.0.4",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.4/DC-Spire-2.0.4.apk",
+  "sha256": "e4fd354f789f7ae850b880084b643fb9fae2d8e092c886d64ceca58b79f497f1",
+  "notes": "DC Spire 2.0.4: fantasy pixel-art UI from the new UI bundle. Redesigned hero select with hanging-scroll hero cards, portrait plaques, stat and relic badges, mechanic info buttons, gold selection frame and a sticky EMBARK button. Matching wooden frames, ribbon headers and sign buttons on the title, HUD, top popovers, combat End Turn and piles, and the reward, shop, monastery, treasure and end screens. Combat: battlefield reaches the hand, Energy/Draw and Discard/End Turn sit in a strip above the cards, cards no longer clip at the bottom, mechanic bar docked under the HUD. Merchant Camp: 4-card shelf on wide/foldable screens and a 2-column services grid. 23 curated animated pixel-art combat VFX."
 }
