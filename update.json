@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0.2",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.2/DC-Spire-2.0.2.apk",
-  "sha256": "770d5e90bd5dda5292870e36b14ce6bfe56506dbfc8d86eb669d22e8fb8918a2",
-  "notes": "DC Spire 2.0.2: all bottom pop-up messages replaced by in-app top info cards below the top bar (Relics, Food with Eat/Discard/Close, notices); top bar now sits below the phone status bar; simpler 3-column, 9-floor map; plain-English top tooltips for hero mechanics and card keywords."
+  "versionCode": 6,
+  "versionName": "2.0.3",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.3/DC-Spire-2.0.3.apk",
+  "sha256": "70af93661e5c09667b996198057b76adfcb17bf64f5930f1fc24521a17940a52",
+  "notes": "DC Spire 2.0.3: each Vanguard Squad Lead now has its own colored warrior sprite and pulsing aura, with a tag-in burst and callout when the Lead changes; bigger color-coded status pills (Vulnerable, Weak, Poison, Mark, Fury) with on-character effects, tappable for explanations; big shield with the Block number on heroes and enemies."
 }
