@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.4",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.4/DC-Spire-2.0.4.apk",
-  "sha256": "e4fd354f789f7ae850b880084b643fb9fae2d8e092c886d64ceca58b79f497f1",
-  "notes": "DC Spire 2.0.4: fantasy pixel-art UI from the new UI bundle. Redesigned hero select with hanging-scroll hero cards, portrait plaques, stat and relic badges, mechanic info buttons, gold selection frame and a sticky EMBARK button. Matching wooden frames, ribbon headers and sign buttons on the title, HUD, top popovers, combat End Turn and piles, and the reward, shop, monastery, treasure and end screens. Combat: battlefield reaches the hand, Energy/Draw and Discard/End Turn sit in a strip above the cards, cards no longer clip at the bottom, mechanic bar docked under the HUD. Merchant Camp: 4-card shelf on wide/foldable screens and a 2-column services grid. 23 curated animated pixel-art combat VFX."
+  "versionCode": 8,
+  "versionName": "2.0.5",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.5/DC-Spire-2.0.5.apk",
+  "sha256": "fab38ffbd8eaa61230934c8b243c4873f31b3bc5619e4d419b5c792e75f2484d",
+  "notes": "DC Spire 2.0.5: three new pixel-art battle arenas from Cainos Pixel Art Top Down (sunlit meadow for battles, mossy ancient ruin for elites, crimson fortress courtyard for the boss) with soft top/bottom vignettes. Cleaner Slay the Spire-style look: calm dark-slate top HUD, popovers (with roomier padding), mechanic bar, Draw/Discard and End Turn instead of busy wood planks. Zero-scroll hero select: compact header, slim Continue pill, 3 side-by-side hero portraits, one spacious detail card with full relic name and effect, EMBARK at the bottom. Merchant Camp is now a woven sage rug with 4 cards and coin price tags (sometimes a SALE card), icon + price relic, food and card removal, and a crimson Leave ribbon. Map redrawn as an aged parchment scroll with dashed ink trails, red ink X on visited stops, pulsing gold rings on next stops, a Legend slip and a crimson Title ribbon."
 }
