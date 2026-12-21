@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v1.0.0/DC-Spire-1.0.0.apk",
-  "sha256": "a5c07fb51519396424845cac6ce5afab389985fd610e47e90207e1f07a5d1be7",
-  "notes": "Initial release of DC Spire — Slay the Spire roguelike deckbuilder with Tiny Swords sprites, bronze/silver/gold card frames, 3 playable heroes, 36 upgradeable cards, 12 relics, 4 potions, 12-floor branching Spire map, and Wi-Fi self-updater."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v1.0.1/DC-Spire-1.0.1.apk",
+  "sha256": "4fa9e436c64c8823827c456c456c29bbdd8a3055d9992a6fba6c0dee489cb45a",
+  "notes": "DC Spire 1.0.1: reliable attack animations (queued lunges, hit flash, recoil, death burst), Slay the Spire fanned hand with pop-up select, drag-up-to-play and card fly-out, clear selected/played feedback, 21 sound effects, looping background music with Music/SFX toggles and top-bar mute."
 }
