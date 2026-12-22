@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0.5",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v2.0.5/DC-Spire-2.0.5.apk",
-  "sha256": "fab38ffbd8eaa61230934c8b243c4873f31b3bc5619e4d419b5c792e75f2484d",
-  "notes": "DC Spire 2.0.5: three new pixel-art battle arenas from Cainos Pixel Art Top Down (sunlit meadow for battles, mossy ancient ruin for elites, crimson fortress courtyard for the boss) with soft top/bottom vignettes. Cleaner Slay the Spire-style look: calm dark-slate top HUD, popovers (with roomier padding), mechanic bar, Draw/Discard and End Turn instead of busy wood planks. Zero-scroll hero select: compact header, slim Continue pill, 3 side-by-side hero portraits, one spacious detail card with full relic name and effect, EMBARK at the bottom. Merchant Camp is now a woven sage rug with 4 cards and coin price tags (sometimes a SALE card), icon + price relic, food and card removal, and a crimson Leave ribbon. Map redrawn as an aged parchment scroll with dashed ink trails, red ink X on visited stops, pulsing gold rings on next stops, a Legend slip and a crimson Title ribbon."
+  "versionCode": 9,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v3.0.0/DC-Spire-3.0.0.apk",
+  "sha256": "58c1c44403e4605a049f861392d1a0de926bf9af3171199ab0dc5cd8a9cbd41f",
+  "notes": "DC Spire 3.0.0: Mega Man Battle Network rebuild. Play as MegaMan.EXE (Charge Shot), ProtoMan.EXE (Step & Counter) or GutsMan.EXE (Panel Break). Cards are Battle Chips with letter codes: play chips with the same code (or *) in a row for a combo bonus, and 3+ in a row is a Program Advance. Viruses replace monsters, with elite viruses and the Navi bosses FireMan.EXE, ElecMan.EXE and ProtoMan.EXE. Relics are now Navi Customizer programs and Food is now Sub Chips. New cyber battle arenas and a cyber map."
 }
