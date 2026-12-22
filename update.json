@@ -2,6 +2,6 @@
   "versionCode": 9,
   "versionName": "3.0.0",
   "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v3.0.0/DC-Spire-3.0.0.apk",
-  "sha256": "58c1c44403e4605a049f861392d1a0de926bf9af3171199ab0dc5cd8a9cbd41f",
+  "sha256": "88185bc2e0da676a09cbb737ecbaee86f911f011ee384bc10bcbbe7607b816b3",
   "notes": "DC Spire 3.0.0: Mega Man Battle Network rebuild. Play as MegaMan.EXE (Charge Shot), ProtoMan.EXE (Step & Counter) or GutsMan.EXE (Panel Break). Cards are Battle Chips with letter codes: play chips with the same code (or *) in a row for a combo bonus, and 3+ in a row is a Program Advance. Viruses replace monsters, with elite viruses and the Navi bosses FireMan.EXE, ElecMan.EXE and ProtoMan.EXE. Relics are now Navi Customizer programs and Food is now Sub Chips. New cyber battle arenas and a cyber map."
 }
