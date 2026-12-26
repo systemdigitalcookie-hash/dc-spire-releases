@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v3.0.0/DC-Spire-3.0.0.apk",
-  "sha256": "88185bc2e0da676a09cbb737ecbaee86f911f011ee384bc10bcbbe7607b816b3",
-  "notes": "DC Spire 3.0.0: Mega Man Battle Network rebuild. Play as MegaMan.EXE (Charge Shot), ProtoMan.EXE (Step & Counter) or GutsMan.EXE (Panel Break). Cards are Battle Chips with letter codes: play chips with the same code (or *) in a row for a combo bonus, and 3+ in a row is a Program Advance. Viruses replace monsters, with elite viruses and the Navi bosses FireMan.EXE, ElecMan.EXE and ProtoMan.EXE. Relics are now Navi Customizer programs and Food is now Sub Chips. New cyber battle arenas and a cyber map."
+  "versionCode": 16,
+  "versionName": "4.0.0",
+  "apkUrl": "https://github.com/systemdigitalcookie-hash/dc-spire-releases/releases/download/v4.0.0/dc-spire-4.0.0.apk",
+  "sha256": "6b58a0efdcfed74d08459a3ee1ba4162a5c0f1557f61ce9ea5f1589dbffcb234",
+  "notes": "EXE Spire 4.0.0: Authentic 3x6 MMBN Battle Grid (panel states, elemental combos, AreaGrab, positional chip shapes, auto-step movement, Program Advances, Counter-Hit Full Synchro, signature virus/boss attacks & signature chip drops), calm virus idle sprites + bespoke Battle Chip VFX, full PET HUD/Energy Core/Chip Folder docks, non-overlapping Reward screen with one-tap CLAIM ALL, EXE Spire rename, and MegaMan.EXE Navi emblem launcher icon."
 }
