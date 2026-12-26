@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "4.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-4.4.0.apk",
-  "sha256": "f693b4399a312b67eab4291bbdfa819c85227abf7721b60868b652616911dc16",
-  "notes": "- NEW: the Navi Customizer! Your programs are now blocks you drag and rotate on a 5x5 grid.\n- Blocks must touch the Command Line. Parts marked + go anywhere. Same colors can't touch.\n- Tap NAVICUST on the map to arrange them, or press AUTO.\n- Your current run keeps its programs."
+  "versionCode": 22,
+  "versionName": "5.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-5.0.0.apk",
+  "sha256": "ec70e3c0ff254019961f5ff691bd13c3ebcc8e4e56178f1a7e297247ea766cdc",
+  "notes": "- NEW: real-time battles! Swipe to move and dodge, tap a chip to use it. Your basic attack fires by itself.\n- A shaking virus with a red ! is about to attack. Get off the orange panels.\n- Hit it with a chip while it shakes to COUNTER: its attack is cancelled and your next chip hits x2.\n- Turn AUTO on and your Navi moves by itself while you use the chips.\n- Prefer turns? Settings > Battle Style."
 }
