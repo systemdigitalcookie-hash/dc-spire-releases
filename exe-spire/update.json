@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "5.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-5.0.0.apk",
-  "sha256": "ec70e3c0ff254019961f5ff691bd13c3ebcc8e4e56178f1a7e297247ea766cdc",
-  "notes": "- NEW: real-time battles! Swipe to move and dodge, tap a chip to use it. Your basic attack fires by itself.\n- A shaking virus with a red ! is about to attack. Get off the orange panels.\n- Hit it with a chip while it shakes to COUNTER: its attack is cancelled and your next chip hits x2.\n- Turn AUTO on and your Navi moves by itself while you use the chips.\n- Prefer turns? Settings > Battle Style."
+  "versionCode": 23,
+  "versionName": "5.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-5.1.0.apk",
+  "sha256": "8d1fe503540169536615018c3fccebd76009880e35a76f2cf5a40a70f37c169c",
+  "notes": "- NEW: the Custom screen, just like classic EXE. Pick your chips, press OK and fight.\n- The CUSTOM bar at the top fills up. When it is full, you pick chips again.\n- Fully automatic Navi: it moves, dodges and shoots. You decide when to use your chips.\n- Everyone fires a buster now. ProtoMan's sword has to charge before he slashes.\n- Every virus has its own pattern with a rest after attacking, and only one attacks at a time.\n- Smarter Navi: it keeps moving and goes for viruses that are resting."
 }
