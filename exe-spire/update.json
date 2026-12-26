@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "4.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-4.3.0.apk",
-  "sha256": "9c5dba6860bba23ba133e2086e440113cb91a2c1d2f4ab19fa2af36238044794",
-  "notes": "- One tap plays a chip. Hold it to read it.\n- Battle forecast: chips show KO! or the HP left, and your HP shows the damage coming.\n- Clear ENEMY PHASE / YOUR TURN, and dodged attacks now show MISS!\n- Story scenes with Chaud, Lan, Dex and the bosses.\n- Pick your first chip at the start of every run.\n- New ProtoMan swords: StepSwrd, AirSwrd, VarSwrd.\n- Higsby's shop, with a Chip Trader gacha machine."
+  "versionCode": 21,
+  "versionName": "4.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-4.4.0.apk",
+  "sha256": "f693b4399a312b67eab4291bbdfa819c85227abf7721b60868b652616911dc16",
+  "notes": "- NEW: the Navi Customizer! Your programs are now blocks you drag and rotate on a 5x5 grid.\n- Blocks must touch the Command Line. Parts marked + go anywhere. Same colors can't touch.\n- Tap NAVICUST on the map to arrange them, or press AUTO.\n- Your current run keeps its programs."
 }
