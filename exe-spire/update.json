@@ -1,0 +1,7 @@
+{
+  "versionCode": 19,
+  "versionName": "4.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-4.2.0.apk",
+  "sha256": "4edf6ad3d4ddb2c4314842700c1890bfb11162ad0d38348b4707f64e2767dca4",
+  "notes": "EXE Spire 4.2.0: a second stage after the boss, with tougher viruses and a new final boss. 14 new combo chips, including Boomer, TimeBomb, Vulcan and Fan, and 2 new Program Advances. Attacks hit only your own row (WideSwrd and CrosBomb reach further), sword and punch chips teleport you in front of the virus, and attacking ends your movement for the turn. Also new 3-virus fights, clearer screens and many bug fixes."
+}
