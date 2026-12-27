@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "5.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-5.1.0.apk",
-  "sha256": "8d1fe503540169536615018c3fccebd76009880e35a76f2cf5a40a70f37c169c",
-  "notes": "- NEW: the Custom screen, just like classic EXE. Pick your chips, press OK and fight.\n- The CUSTOM bar at the top fills up. When it is full, you pick chips again.\n- Fully automatic Navi: it moves, dodges and shoots. You decide when to use your chips.\n- Everyone fires a buster now. ProtoMan's sword has to charge before he slashes.\n- Every virus has its own pattern with a rest after attacking, and only one attacks at a time.\n- Smarter Navi: it keeps moving and goes for viruses that are resting."
+  "versionCode": 24,
+  "versionName": "6.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/systemdigitalcookie-hash/dc-spire-releases/main/exe-spire/exe-spire-6.0.0.apk",
+  "sha256": "136c9d63558e4970571b6b936998d0ecd3504408e7cb141c3661fbb7d99e1278",
+  "notes": "- NO MORE MANA: pick up to 3 chips each time the Custom screen opens, then use them when you like.\n- Viruses and bosses no longer block or power up. They only move and attack, each with its own classic pattern.\n- Every chip redone to work like a Battle Chip: spreads, bombs that land 3 panels ahead, swords, waves, quakes, AreaGrab, Invis, Barrier and more.\n- NEW: Program Advances. The right 3 chips fuse into one, such as Sword + WideSwrd + LongSwrd.\n- Elements matter: hitting a weakness deals double damage.\n- MegaMan and GutsMan now charge a strong attack too, just like ProtoMan's sword.\n- Tune-Up turns a chip into its stronger version, such as Cannon into HiCannon.\n- Folders are now 15 chips. Runs you already started keep going with the new chips."
 }
